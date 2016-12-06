@@ -3,7 +3,7 @@
 ## level 1
 - trace only depends on master (submitted)
 - task-meta only depends on master (submitted)
-- consistent-filterers only depends on master (submitted)
+- consistent-filterers only depends on master (merged)
 
 ## level 2
 - refactor-yaml depends on task-meta
