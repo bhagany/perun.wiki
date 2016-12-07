@@ -1,14 +1,14 @@
 # PR plan
 
 ## level 1
-- trace only depends on master (submitted)
-- task-meta only depends on master (submitted)
+- trace only depends on master (merged)
+- task-meta only depends on master (merged)
 - consistent-filterers only depends on master (merged)
 
 ## level 2
-- refactor-yaml depends on task-meta
-- render-pre-wrap depends on trace and task-meta
-- boot-file-meta depends on trace, task-meta and consistent-filterers
+- refactor-yaml depends on task-meta (submitted #121)
+- render-pre-wrap depends on trace and task-meta (submitted #122)
+- boot-file-meta depends on trace, task-meta and consistent-filterers (submitted #123)
   - Question about how to deal with requiring `boot` in `io.perun.core`. The problem arises when a project doesn't depend on `boot` itself, and then executes a fn in a pod, and the fn's namespace requires `io.perun.core`. The pod can't find `boot.core`, and so, boom. Options:
     - Make projects depend on `boot`
     - Add `boot` to pod dependencies when pod namespaces require `io.perun.core`
