@@ -20,6 +20,7 @@
 
 ## level 4
 - content-pipeline depends on refactor-yaml, merge-filedata, and render-pre-wrap
+  - Accidentally fixes #77
 
 ## level 5
 - assortment depends on content-pipeline
