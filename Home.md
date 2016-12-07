@@ -1,9 +1,9 @@
 # PR plan
 
 ## level 1
-- trace only depends on master (merged)
-- task-meta only depends on master (merged)
-- consistent-filterers only depends on master (merged)
+- trace only depends on master (merged #117)
+- task-meta only depends on master (merged #116)
+- consistent-filterers only depends on master (merged #119)
 
 ## level 2
 - refactor-yaml depends on task-meta (submitted #121)
