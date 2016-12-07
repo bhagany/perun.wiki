@@ -11,7 +11,7 @@
 - boot-file-meta depends on trace, task-meta and consistent-filterers
   - Question about how to deal with requiring `boot` in `io.perun.core`. The problem arises when a project doesn't depend on `boot` itself, and then executes a fn in a pod, and the fn's namespace requires `io.perun.core`. The pod can't find `boot.core`, and so, boom. Options:
     - Make projects depend on `boot`
-    - Add `boot` to pod dependencies pod namespaces require `io.perun.core`
+    - Add `boot` to pod dependencies when pod namespaces require `io.perun.core`
     - Split the `boot`-using parts of `io.perun.core` into a separate namespace, and don't require that namespace from a pod
     - Something else?
 
