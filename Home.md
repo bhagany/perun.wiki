@@ -24,3 +24,4 @@
 
 ## level 5
 - assortment depends on content-pipeline
+- static depends on content-pipeline
