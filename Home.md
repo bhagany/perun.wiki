@@ -25,3 +25,6 @@
 ## level 5
 - assortment depends on content-pipeline
 - static depends on content-pipeline
+
+## level 5a
+- namespaced-meta depends on content-pipeline, but it would be convenient to have level 5 merged first
