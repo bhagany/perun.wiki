@@ -21,11 +21,14 @@
 ## level 4
 - content-pipeline depends on refactor-yaml, merge-filedata, and render-pre-wrap
   - Accidentally fixes #77
+  - Makes #105 easy to implement yourself
   - writeup: https://github.com/bhagany/perun/wiki/Content-pipeline
 
 ## level 5
 - assortment depends on content-pipeline
+  - can be used to paginate (#63), and make tags (#27) - we could build these tasks on top of `assortment`
 - static depends on content-pipeline
+  - requested in #55
 
 ## level 5a
 - namespaced-meta depends on content-pipeline, but it would be convenient to have level 5 merged first
