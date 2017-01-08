@@ -16,10 +16,10 @@
     - Something else?
 
 ## level 3
-- merge-filedata depends on boot-file-meta, not because of conflicts, but because of programming logic (submitted #131)
+- merge-filedata depends on boot-file-meta, not because of conflicts, but because of programming logic (merged #131)
 
 ## level 4
-- content-pipeline depends on refactor-yaml, merge-filedata, and render-pre-wrap
+- content-pipeline depends on refactor-yaml, merge-filedata, and render-pre-wrap (submitted #132)
   - Accidentally fixes #77
   - Makes #105 easy to implement yourself
   - writeup: https://github.com/bhagany/perun/wiki/Content-pipeline
