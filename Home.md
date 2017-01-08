@@ -26,9 +26,14 @@
 
 ## level 5
 - assortment depends on content-pipeline
-  - can be used to paginate (#63), and make tags (#27) - we could build these tasks on top of `assortment`
 - static depends on content-pipeline
   - requested in #55
 
 ## level 5a
 - namespaced-meta depends on content-pipeline, but it would be convenient to have level 5 merged first
+
+## level 6
+- tags depends on assortment
+  - requested in #27
+- paginate depends on assortment
+  - requested in #63
