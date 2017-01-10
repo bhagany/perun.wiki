@@ -24,4 +24,4 @@ To further enhance perun's composability with 3rd parties, I have added an `exte
 
 In addition to these changes, I did some general tightening up of the code. If you have questions about some choices I made, feel free to ask, I am happy to explain my reasoning.
 
-* `:slug` is a function of `:path`, `:permalink` is a function of `:path` and `:out-dir`, and `:canonical-url` is a function of `:base-url` and `:permalink`.
+\* `:slug` is a function of `:path`, `:permalink` is a function of `:path` and `:out-dir`, and `:canonical-url` is a function of `:base-url` and `:permalink`.
