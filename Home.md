@@ -30,8 +30,8 @@
   - Writeup in-progress
 
 ## level 6
-- assortment depends on content-pipeline
-- static depends on content-pipeline
+- assortment depends on fileset-invictus
+- static depends on fileset-invictus
   - requested in #55
 
 ## level 6a
