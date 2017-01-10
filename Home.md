@@ -25,14 +25,19 @@
   - writeup: https://github.com/bhagany/perun/wiki/Content-pipeline
 
 ## level 5
+- fileset-invictus depends on content-pipeline
+  - Fix #99
+  - Writeup in-progress
+
+## level 6
 - assortment depends on content-pipeline
 - static depends on content-pipeline
   - requested in #55
 
-## level 5a
-- namespaced-meta depends on content-pipeline, but it would be convenient to have level 5 merged first
+## level 6a
+- namespaced-meta depends on content-pipeline, but it would be convenient to have level 6 merged first
 
-## level 6
+## level 7
 - tags depends on assortment
   - requested in #27
 - paginate depends on assortment
