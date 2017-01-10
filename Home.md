@@ -27,7 +27,7 @@
 ## level 5
 - fileset-invictus depends on content-pipeline
   - Fix #99
-  - Writeup in-progress
+  - writeup: https://github.com/bhagany/perun/wiki/Fileset-Invictus
 
 ## level 6
 - assortment depends on fileset-invictus
