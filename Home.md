@@ -34,11 +34,11 @@
 - static depends on fileset-invictus
   - requested in #55
 
-## level 6a
-- namespaced-meta depends on content-pipeline, but it would be convenient to have level 6 merged first
-
 ## level 7
 - tags depends on assortment
   - requested in #27
 - paginate depends on assortment
   - requested in #63
+
+## level 8
+- namespaced-meta can wait, I guess
