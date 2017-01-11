@@ -4,7 +4,7 @@ If `content-pipeline` was the "tick", then this PR is the "tock".  Whereas the f
 - Resolve coupling between `slug`, `permalink`, and `canonical-url` (#99)
 - Stop relying on too-general metadata (ie. `:has-content`) for filtering
 
-My jumping off point for these changes was my discomfort with the path-related tasks, primarily `slug`, `permalink` and `canonical-url`. As #99 suggests, the coupling between them is not ideal. The thing that first got to me was that it's possible to end up with inconsistencies between these values. But more than that, the values that these tasks set are functions of values that perun already knows*. It occurred to me that if perun were to use a file's location in the fileset as the source of truth for these derived values, then the coupling problem melts away. In fact, in many cases, the need to use these tasks at all goes away.
+My jumping off point for these changes was my discomfort with the path-related tasks, primarily `slug`, `permalink` and `canonical-url`. As #99 suggests, the coupling between them is not ideal. The thing that first got to me was that it's possible to end up with inconsistencies between these values. But more than that, the values that these tasks set are functions of values that perun already knows\*. It occurred to me that if perun were to use a file's location in the fileset as the source of truth for these derived values, then the coupling problem melts away. In fact, in many cases, the need to use these tasks at all goes away.
 
 Rather than setting path-related values in metadata the first time perun visits a file, this PR instead automatically sets them when metadata is accessed. This guarantees that the values are consistent with the location of the files they were retrieved from. In addition, this makes the `base` task and the `add-filedata` helper function obsolete, so `base` is now a pass-thru and outputs a deprecation warning.
 
@@ -22,6 +22,6 @@ To further enhance perun's composability with 3rd parties, I have added an `exte
         ))
 ```
 
-In addition to these changes, I did some general tightening up of the code. If you have questions about some choices I made, feel free to ask, I am happy to explain my reasoning.
+In addition to these changes, I did some general tightening up of the code. If you have questions about some choices I made, feel free to ask. I am happy to explain my reasoning, and to change when it's wrong.
 
 \* `:slug` is a function of `:path`, `:permalink` is a function of `:path` and `:out-dir`, and `:canonical-url` is a function of `:base-url` and `:permalink`.
