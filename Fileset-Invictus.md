@@ -30,4 +30,5 @@ In addition to these changes, I did some general tightening up of the code. If y
 - if you've written filters that are supposed to select non-HTML files, you'll have to add an `extensions` parameter that includes those files
 
 \* `:slug` is a function of `:path`, `:permalink` is a function of `:path` and `:out-dir`\*\*, and `:canonical-url` is a function of `:base-url` and `:permalink`.
+
 \*\* `:permalink` _used_ to be a function of `:out-dir`, but this PR makes it a function of the new `:doc-root` global metadata.
