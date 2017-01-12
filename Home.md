@@ -21,7 +21,6 @@
 ## level 4
 - content-pipeline depends on refactor-yaml, merge-filedata, and render-pre-wrap (submitted #132)
   - Accidentally fixes #77
-  - Makes #105 easy to implement yourself
   - writeup: https://github.com/bhagany/perun/wiki/Content-pipeline
 
 ## level 5
@@ -33,6 +32,8 @@
 - assortment depends on fileset-invictus
 - static depends on fileset-invictus
   - requested in #55
+- markdown-asunder depends on fileset-invictus
+  - Makes #105 easy to implement yourself, obsoletes #106
 
 ## level 7
 - tags depends on assortment
