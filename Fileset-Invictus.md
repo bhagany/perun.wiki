@@ -28,6 +28,7 @@ In addition to these changes, I did some general tightening up of the code. If y
 - if you relied on `:mime-type` or `:file-type`, the new `mime-type` task should be added to your pipeline
 - if your `:out-dir` is something other than `"public"`, you'll probably want to set `:doc-root` in global metadata
 - if you've written filters that are supposed to select non-HTML files, you'll have to add an `extensions` parameter that includes those files
+- the `permalink-fn` and `slug-fn` functions now have the same signature, and they take two parameters - `global-meta`, and the metadata for the entry.
 
 \* `:slug` is a function of `:path`, `:permalink` is a function of `:path` and `:out-dir`\*\*, and `:canonical-url` is a function of `:base-url` and `:permalink`.
 
