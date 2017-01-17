@@ -29,11 +29,11 @@
   - writeup: https://github.com/bhagany/perun/wiki/Fileset-Invictus
 
 ## level 6
-- tags depends on assortment
+- tags depends on fileset-invictus
   - requested in #27
 - static depends on fileset-invictus
   - requested in #55
-- paginate depends on assortment
+- paginate depends on fileset-invictus
   - requested in #63
 - markdown-asunder depends on fileset-invictus
   - Makes #105 easy to implement yourself, obsoletes #106
