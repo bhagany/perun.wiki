@@ -29,17 +29,14 @@
   - writeup: https://github.com/bhagany/perun/wiki/Fileset-Invictus
 
 ## level 6
-- assortment depends on fileset-invictus
+- tags depends on assortment
+  - requested in #27
 - static depends on fileset-invictus
   - requested in #55
+- paginate depends on assortment
+  - requested in #63
 - markdown-asunder depends on fileset-invictus
   - Makes #105 easy to implement yourself, obsoletes #106
 
 ## level 7
-- tags depends on assortment
-  - requested in #27
-- paginate depends on assortment
-  - requested in #63
-
-## level 8
 - namespaced-meta can wait, I guess
