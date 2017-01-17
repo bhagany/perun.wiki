@@ -37,6 +37,7 @@
   - requested in #63
 - markdown-asunder depends on fileset-invictus
   - Makes #105 easy to implement yourself, obsoletes #106
+  - fixes #133
 
 ## level 7
 - namespaced-meta can wait, I guess
