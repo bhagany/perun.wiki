@@ -24,18 +24,18 @@
   - writeup: https://github.com/bhagany/perun/wiki/Content-pipeline
 
 ## level 5
-- fileset-invictus depends on content-pipeline (submitted https://github.com/hashobject/perun/pull/138)
+- fileset-invictus depends on content-pipeline (merged https://github.com/hashobject/perun/pull/138)
   - Fix #99
   - writeup: https://github.com/bhagany/perun/wiki/Fileset-Invictus
 
 ## level 6
-- tags depends on fileset-invictus
+- tags depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/140)
   - requested in #27
-- static depends on fileset-invictus
+- static depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/142)
   - requested in #55
-- paginate depends on fileset-invictus
+- paginate depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/141)
   - requested in #63
-- markdown-asunder depends on fileset-invictus
+- markdown-asunder depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/143)
   - Makes #105 easy to implement yourself, obsoletes #106
   - fixes #133
 
