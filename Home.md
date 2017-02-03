@@ -33,7 +33,7 @@
   - requested in #27
 - static depends on fileset-invictus (merged https://github.com/hashobject/perun/pull/142)
   - requested in #55
-- paginate depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/141)
+- paginate depends on fileset-invictus (merged https://github.com/hashobject/perun/pull/141)
   - requested in #63
 - markdown-asunder depends on fileset-invictus (merged https://github.com/hashobject/perun/pull/143)
   - Makes #105 easy to implement yourself, obsoletes #106
