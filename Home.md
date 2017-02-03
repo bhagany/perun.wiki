@@ -29,7 +29,7 @@
   - writeup: https://github.com/bhagany/perun/wiki/Fileset-Invictus
 
 ## level 6
-- tags depends on fileset-invictus (submitted https://github.com/hashobject/perun/pull/140)
+- tags depends on fileset-invictus (merged https://github.com/hashobject/perun/pull/140)
   - requested in #27
 - static depends on fileset-invictus (merged https://github.com/hashobject/perun/pull/142)
   - requested in #55
